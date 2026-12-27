@@ -9,7 +9,7 @@
     </button>
     <button
       onclick="
-        CardQuantity = CardQuantity + 1;
+        CardQuantity += 1;
         console.log(`Card Quantity: ${CardQuantity}`);
       "
     >
@@ -17,7 +17,7 @@
     </button>
     <button
       onclick="
-        CardQuantity = CardQuantity + 2;
+        CardQuantity += 2;
         console.log(`Card Quantity: ${CardQuantity}`);
       "
     >
@@ -25,7 +25,7 @@
     </button>
     <button
       onclick="
-        CardQuantity = CardQuantity + 3;
+        CardQuantity += 3;
         console.log(`Card Quantity: ${CardQuantity}`);
       "
     >
@@ -34,6 +34,7 @@
     <button
       onclick="
         CardQuantity = 0;
+        console.log('card was reset');
         console.log(`Card Quantity: ${CardQuantity}`);
       "
     >
