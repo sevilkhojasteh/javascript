@@ -4,11 +4,41 @@
     <title>Cart Quantity</title>
   </head>
   <body>
-    <button onclick="console.log('Card Quantity: 0')">Show Quantity</button>
-    <button>Add to Card</button>
-    <button>+2</button>
-    <button>+3</button>
-    <button>Reset Card</button>
+    <button onclick="console.log(`Card Quantity: ${CardQuantity}`)">
+      Show Quantity
+    </button>
+    <button
+      onclick="
+        CardQuantity = CardQuantity + 1;
+        console.log(`Card Quantity: ${CardQuantity}`);
+      "
+    >
+      Add to Card
+    </button>
+    <button
+      onclick="
+        CardQuantity = CardQuantity + 2;
+        console.log(`Card Quantity: ${CardQuantity}`);
+      "
+    >
+      +2
+    </button>
+    <button
+      onclick="
+        CardQuantity = CardQuantity + 3;
+        console.log(`Card Quantity: ${CardQuantity}`);
+      "
+    >
+      +3
+    </button>
+    <button
+      onclick="
+        CardQuantity = 0;
+        console.log(`Card Quantity: ${CardQuantity}`);
+      "
+    >
+      Reset Card
+    </button>
     <script>
       let CardQuantity = 0;
     </script>
