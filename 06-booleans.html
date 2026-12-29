@@ -1,18 +1,27 @@
 <!doctype html>
 <html>
   <head>
-    <title>Variables</title>
+    <title>Booleans</title>
   </head>
   <body>
     <script>
-      let variable1 = 3;
-      console.log(variable1 + 2);
-      let calculation = 2 + 2;
-      variable1 = 5;
-      console.log(variable1);
+      // there are two ways to check the quality
+      console.log(5 == "5.00");
+      //  == converts two sides to the same type and then check them
+      console.log(5 === "5.00");
 
-      variable1 = variable1 + 1
-      
+      if (true) {
+        console.log("hello");
+      } else {
+        console.log("bye");
+      }
+
+      let variable1 = 18;
+      if (variable1 >= 18) {
+        console.log("You can drive!");
+      } else {
+        console.log("you are not old enough to drive!");
+      }
     </script>
   </body>
 </html>
